@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "toyota_gt_one",
+    "display_name": "Toyota GT-One TS020",
+    "manufacturer": "Toyota",
+    "year": 1999,
+    "active_years": [
+      1998,
+      1999
+    ],
+    "class": "P1",
+    "ac_model": "toyota_gt_one",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 900,
+      "top_speed_kph": 341,
+      "drivetrain": "RWD",
+      "engine": "3.6L Twin-Turbo V8",
+      "downforce": 95,
+      "handling": 95,
+      "braking": 94,
+      "power_to_weight": 666.7,
+      "accel_0_100s": 2.9
+    },
+    "description": "Toyota's all-out assault on Le Mans. The TS020 ran at the front of the 1999 24 Hours before mechanical failure. A road car was even homologated to meet GT1 rules \u2014 proving Toyota's total commitment to winning outright.",
+    "mod_search_hint": "Toyota GT-One TS020 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 666.7,
+      "balanced_ptw": 666.7
+    }
+  },
+  {
+    "id": "nissan_r390_gt1",
+    "display_name": "Nissan R390 GT1",
+    "manufacturer": "Nissan",
+    "year": 1998,
+    "active_years": [
+      1997,
+      1998
+    ],
+    "class": "P1",
+    "ac_model": "nissan_r390_gt1",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 560,
+      "weight_kg": 920,
+      "top_speed_kph": 333,
+      "drivetrain": "RWD",
+      "engine": "3.5L Twin-Turbo V8",
+      "downforce": 94,
+      "handling": 90,
+      "braking": 89,
+      "power_to_weight": 608.7,
+      "accel_0_100s": 3.0
+    },
+    "description": "Built around a single homologation road car, the R390 used aerodynamics borrowed from the Le Mans-winning Nissan R391. A genuine 24 Hours of Le Mans front-runner in its class.",
+    "mod_search_hint": "Nissan R390 GT1 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 608.7,
+      "balanced_ptw": 608.7
+    }
+  },
+  {
+    "id": "bmw_v12_lmr",
+    "display_name": "BMW V12 LMR",
+    "manufacturer": "BMW",
+    "year": 1999,
+    "active_years": [
+      1998,
+      1999
+    ],
+    "class": "P1",
+    "ac_model": "bmw_v12_lmr",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 900,
+      "top_speed_kph": 341,
+      "drivetrain": "RWD",
+      "engine": "6.1L V12",
+      "downforce": 95,
+      "handling": 95,
+      "braking": 94,
+      "power_to_weight": 666.7,
+      "accel_0_100s": 2.9
+    },
+    "description": "BMW Motorsport's open-top Le Mans prototype, built on Williams F1 chassis know-how. Took outright victory at the 1999 24 Hours of Le Mans, ending BMW's long wait for the big one.",
+    "mod_search_hint": "BMW V12 LMR AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 666.7,
+      "balanced_ptw": 666.7
+    }
+  },
+  {
+    "id": "porsche_gt1_98",
+    "display_name": "Porsche 911 GT1 '98",
+    "manufacturer": "Porsche",
+    "year": 1998,
+    "active_years": [
+      1998,
+      1998
+    ],
+    "class": "P1",
+    "ac_model": "porsche_gt1_98",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1050,
+      "top_speed_kph": 341,
+      "drivetrain": "RWD",
+      "engine": "3.2L Twin-Turbo Flat-6",
+      "downforce": 94,
+      "handling": 82,
+      "braking": 84,
+      "power_to_weight": 571.4,
+      "accel_0_100s": 3.2
+    },
+    "description": "The final, most extreme evolution of Porsche's GT1 program \u2014 a carbon monocoque racer wearing a 911 silhouette in name only. Took a famous 1-2 finish at Le Mans 1998.",
+    "mod_search_hint": "Porsche 911 GT1 98 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 571.4,
+      "balanced_ptw": 571.4
+    }
+  },
+  {
+    "id": "mercedes_clk_lm",
+    "display_name": "Mercedes-Benz CLK LM",
+    "manufacturer": "Mercedes-Benz",
+    "year": 1998,
+    "active_years": [
+      1998,
+      1998
+    ],
+    "class": "P1",
+    "ac_model": "mercedes_clk_lm",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 900,
+      "top_speed_kph": 341,
+      "drivetrain": "RWD",
+      "engine": "6.0L V8",
+      "downforce": 94,
+      "handling": 91,
+      "braking": 90,
+      "power_to_weight": 666.7,
+      "accel_0_100s": 2.9
+    },
+    "description": "Mercedes' purpose-built Le Mans prototype, developed in parallel with the CLK GTR road car program. Withdrawn after the 1999 Le Mans flip incidents involving its sister car.",
+    "mod_search_hint": "Mercedes CLK LM AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 666.7,
+      "balanced_ptw": 666.7
+    }
+  },
+  {
+    "id": "ferrari_333sp",
+    "display_name": "Ferrari 333 SP",
+    "manufacturer": "Ferrari",
+    "year": 1996,
+    "active_years": [
+      1995,
+      2000
+    ],
+    "class": "P1",
+    "ac_model": "ferrari_333sp",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 650,
+      "weight_kg": 870,
+      "top_speed_kph": 351,
+      "drivetrain": "RWD",
+      "engine": "4.0L V12",
+      "downforce": 91,
+      "handling": 86,
+      "braking": 82,
+      "power_to_weight": 747.1,
+      "accel_0_100s": 2.7
+    },
+    "description": "Ferrari's first purpose-built sports prototype since the 1973 312 PB. A privateer favourite throughout the WSC and IMSA seasons, the 333 SP remained a podium threat from its 1994 debut all the way to Petit Le Mans 2000.",
+    "mod_search_hint": "Ferrari 333 SP AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 59,
+      "restrictor_pct": 0,
+      "real_ptw": 747.1,
+      "balanced_ptw": 699.7
+    }
+  },
+  {
+    "id": "riley_scott_mkiii",
+    "display_name": "Riley & Scott Mk III",
+    "manufacturer": "Riley & Scott",
+    "year": 1997,
+    "active_years": [
+      1995,
+      2000
+    ],
+    "class": "P1",
+    "ac_model": "riley_scott_mkiii",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 920,
+      "top_speed_kph": 342,
+      "drivetrain": "RWD",
+      "engine": "4.0L Oldsmobile Aurora V8",
+      "downforce": 92,
+      "handling": 86,
+      "braking": 84,
+      "power_to_weight": 652.2,
+      "accel_0_100s": 2.9
+    },
+    "description": "The privateer's weapon of choice in the WSC and US Road Racing Championship \u2014 simple, durable, and quick. Multiple class wins at Daytona and Sebring across a five-year career.",
+    "mod_search_hint": "Riley Scott Mk III AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 652.2,
+      "balanced_ptw": 652.2
+    }
+  },
+  {
+    "id": "panoz_lmp1_roadster_s",
+    "display_name": "Panoz LMP-1 Roadster S",
+    "manufacturer": "Panoz",
+    "year": 1999,
+    "active_years": [
+      1998,
+      2000
+    ],
+    "class": "P1",
+    "ac_model": "panoz_lmp1_roadster_s",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 900,
+      "top_speed_kph": 341,
+      "drivetrain": "RWD",
+      "engine": "6.0L Ford V8",
+      "downforce": 95,
+      "handling": 95,
+      "braking": 94,
+      "power_to_weight": 666.7,
+      "accel_0_100s": 2.9
+    },
+    "description": "Front-engined when every rival ran mid-engine \u2014 Don Panoz's open prototype was as distinctive in sound as in silhouette. A regular front-runner in the inaugural American Le Mans Series.",
+    "mod_search_hint": "Panoz LMP1 Roadster S AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 666.7,
+      "balanced_ptw": 666.7
+    }
+  },
+  {
+    "id": "audi_r8r",
+    "display_name": "Audi R8R",
+    "manufacturer": "Audi",
+    "year": 1999,
+    "active_years": [
+      1999,
+      1999
+    ],
+    "class": "P1",
+    "ac_model": "audi_r8r",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 900,
+      "top_speed_kph": 341,
+      "drivetrain": "RWD",
+      "engine": "3.6L Twin-Turbo V8",
+      "downforce": 95,
+      "handling": 95,
+      "braking": 94,
+      "power_to_weight": 666.7,
+      "accel_0_100s": 2.9
+    },
+    "description": "Audi's first Le Mans prototype \u2014 a closed-cockpit testbed for the technology that would dominate the next decade. Finished third overall on its 1999 Le Mans debut.",
+    "mod_search_hint": "Audi R8R AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 666.7,
+      "balanced_ptw": 666.7
+    }
+  },
+  {
+    "id": "audi_r8_lmp",
+    "display_name": "Audi R8",
+    "manufacturer": "Audi",
+    "year": 2000,
+    "active_years": [
+      2000,
+      2000
+    ],
+    "class": "P1",
+    "ac_model": "audi_r8_lmp",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 610,
+      "weight_kg": 900,
+      "top_speed_kph": 342,
+      "drivetrain": "RWD",
+      "engine": "3.6L Twin-Turbo V8",
+      "downforce": 96,
+      "handling": 99,
+      "braking": 99,
+      "power_to_weight": 677.8,
+      "accel_0_100s": 2.9
+    },
+    "description": "The car that rewrote endurance racing. Reliable, fast and beautifully engineered, the open-cockpit R8 swept Le Mans and the ALMS in its debut season \u2014 the start of a legendary run.",
+    "mod_search_hint": "Audi R8 LMP900 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 677.8,
+      "balanced_ptw": 677.8
+    }
+  },
+  {
+    "id": "courage_c36",
+    "display_name": "Courage C36",
+    "manufacturer": "Courage",
+    "year": 1997,
+    "active_years": [
+      1997,
+      2000
+    ],
+    "class": "P1",
+    "ac_model": "courage_c36",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 580,
+      "weight_kg": 900,
+      "top_speed_kph": 338,
+      "drivetrain": "RWD",
+      "engine": "3.2L Twin-Turbo Porsche Flat-6",
+      "downforce": 92,
+      "handling": 87,
+      "braking": 85,
+      "power_to_weight": 644.4,
+      "accel_0_100s": 2.9
+    },
+    "description": "A staple of the French and international prototype scene through the late '90s, the nimble little Courage chassis punched well above its budget against factory-backed rivals.",
+    "mod_search_hint": "Courage C36 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 644.4,
+      "balanced_ptw": 644.4
+    }
+  },
+  {
+    "id": "cadillac_northstar_lmp",
+    "display_name": "Cadillac Northstar LMP",
+    "manufacturer": "Cadillac",
+    "year": 2000,
+    "active_years": [
+      2000,
+      2000
+    ],
+    "class": "P1",
+    "ac_model": "cadillac_northstar_lmp",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 950,
+      "top_speed_kph": 340,
+      "drivetrain": "RWD",
+      "engine": "4.0L Northstar V8",
+      "downforce": 96,
+      "handling": 96,
+      "braking": 97,
+      "power_to_weight": 631.6,
+      "accel_0_100s": 3.0
+    },
+    "description": "GM's return to top-level sports car racing \u2014 brash, loud, and still finding its feet in its debut season. A heavyweight contender with the most American engine on the grid.",
+    "mod_search_hint": "Cadillac Northstar LMP AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 631.6,
+      "balanced_ptw": 631.6
+    }
+  },
+  {
+    "id": "mclaren_f1_gtr",
+    "display_name": "McLaren F1 GTR",
+    "manufacturer": "McLaren",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1997
+    ],
+    "class": "GT1",
+    "ac_model": "mclaren_f1_gtr",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1012,
+      "top_speed_kph": 331,
+      "drivetrain": "RWD",
+      "engine": "6.1L BMW V12",
+      "downforce": 84,
+      "handling": 83,
+      "braking": 80,
+      "power_to_weight": 592.9,
+      "accel_0_100s": 3.1
+    },
+    "description": "Born from the road-going hypercar, the F1 GTR dominated the BPR Global GT Series from its first season, winning the Le Mans 24 Hours outright in 1995 against purpose-built prototypes.",
+    "mod_search_hint": "McLaren F1 GTR AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 83,
+      "restrictor_pct": 0,
+      "real_ptw": 592.9,
+      "balanced_ptw": 547.9
+    }
+  },
+  {
+    "id": "mclaren_f1_gtr_longtail",
+    "display_name": "McLaren F1 GTR Longtail",
+    "manufacturer": "McLaren",
+    "year": 1997,
+    "active_years": [
+      1997,
+      1997
+    ],
+    "class": "GT1",
+    "ac_model": "mclaren_f1_gtr_longtail",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 660,
+      "weight_kg": 915,
+      "top_speed_kph": 341,
+      "drivetrain": "RWD",
+      "engine": "6.1L BMW V12",
+      "downforce": 86,
+      "handling": 96,
+      "braking": 92,
+      "power_to_weight": 721.3,
+      "accel_0_100s": 2.8
+    },
+    "description": "A wholesale aerodynamic rework for the 1997 season \u2014 longer, lighter and faster, built to fend off the new wave of Porsche and Mercedes factory GT1 challengers.",
+    "mod_search_hint": "McLaren F1 GTR Longtail AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 120,
+      "restrictor_pct": 12,
+      "real_ptw": 721.3,
+      "balanced_ptw": 561.2
+    }
+  },
+  {
+    "id": "mercedes_clk_gtr",
+    "display_name": "Mercedes-Benz CLK GTR",
+    "manufacturer": "Mercedes-Benz",
+    "year": 1997,
+    "active_years": [
+      1997,
+      1998
+    ],
+    "class": "GT1",
+    "ac_model": "mercedes_clk_gtr",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1100,
+      "top_speed_kph": 331,
+      "drivetrain": "RWD",
+      "engine": "6.0L V8",
+      "downforce": 86,
+      "handling": 85,
+      "braking": 85,
+      "power_to_weight": 545.5,
+      "accel_0_100s": 3.2
+    },
+    "description": "Mercedes' factory GT1 silver arrow, dominant in the FIA GT Championship through 1997-98. Underneath the CLK road-car looks sits a full carbon-fibre racing prototype.",
+    "mod_search_hint": "Mercedes CLK GTR AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 545.5,
+      "balanced_ptw": 545.5
+    }
+  },
+  {
+    "id": "porsche_gt1_97",
+    "display_name": "Porsche 911 GT1 '97",
+    "manufacturer": "Porsche",
+    "year": 1997,
+    "active_years": [
+      1997,
+      1997
+    ],
+    "class": "GT1",
+    "ac_model": "porsche_gt1_97",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1100,
+      "top_speed_kph": 331,
+      "drivetrain": "RWD",
+      "engine": "3.2L Twin-Turbo Flat-6",
+      "downforce": 86,
+      "handling": 85,
+      "braking": 85,
+      "power_to_weight": 545.5,
+      "accel_0_100s": 3.2
+    },
+    "description": "Evolution of Porsche's original GT1 concept with a revised aero package and a closer relationship to the road-going homologation special. A consistent Le Mans and FIA GT podium contender.",
+    "mod_search_hint": "Porsche 911 GT1 97 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 545.5,
+      "balanced_ptw": 545.5
+    }
+  },
+  {
+    "id": "porsche_gt1_96",
+    "display_name": "Porsche 911 GT1 '96",
+    "manufacturer": "Porsche",
+    "year": 1996,
+    "active_years": [
+      1996,
+      1996
+    ],
+    "class": "GT1",
+    "ac_model": "porsche_gt1_96",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1150,
+      "top_speed_kph": 331,
+      "drivetrain": "RWD",
+      "engine": "3.2L Twin-Turbo Flat-6",
+      "downforce": 85,
+      "handling": 79,
+      "braking": 80,
+      "power_to_weight": 521.7,
+      "accel_0_100s": 3.3
+    },
+    "description": "The original \u2014 Porsche's first purpose-built GT1, debuting at Le Mans 1996 and finishing 1-2 against the McLaren F1 GTRs on its very first attempt.",
+    "mod_search_hint": "Porsche 911 GT1 96 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 521.7,
+      "balanced_ptw": 521.7
+    }
+  },
+  {
+    "id": "saleen_s7r",
+    "display_name": "Saleen S7R",
+    "manufacturer": "Saleen",
+    "year": 2000,
+    "active_years": [
+      2000,
+      2000
+    ],
+    "class": "GT1",
+    "ac_model": "saleen_s7r",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1150,
+      "top_speed_kph": 329,
+      "drivetrain": "RWD",
+      "engine": "7.0L Twin-Turbo V8",
+      "downforce": 90,
+      "handling": 93,
+      "braking": 96,
+      "power_to_weight": 521.7,
+      "accel_0_100s": 3.3
+    },
+    "description": "America's answer to the European GT1 hypercars. Steve Saleen's twin-turbo monster announced itself at the very end of the era it was built for, but never lacked for drama or noise.",
+    "mod_search_hint": "Saleen S7R AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 521.7,
+      "balanced_ptw": 521.7
+    }
+  },
+  {
+    "id": "lister_storm_gtl",
+    "display_name": "Lister Storm GTL",
+    "manufacturer": "Lister",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1997
+    ],
+    "class": "GT1",
+    "ac_model": "lister_storm_gtl",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1150,
+      "top_speed_kph": 331,
+      "drivetrain": "RWD",
+      "engine": "7.0L V12",
+      "downforce": 84,
+      "handling": 76,
+      "braking": 76,
+      "power_to_weight": 521.7,
+      "accel_0_100s": 3.3
+    },
+    "description": "Britain's biggest, loudest GT1 entrant. The Storm's V12 bellow was unmistakable across the BPR and early FIA GT paddocks, even if outright pace never quite matched the factory teams.",
+    "mod_search_hint": "Lister Storm GTL AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 521.7,
+      "balanced_ptw": 521.7
+    }
+  },
+  {
+    "id": "marcos_lm600",
+    "display_name": "Marcos LM600",
+    "manufacturer": "Marcos",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1997
+    ],
+    "class": "GT1",
+    "ac_model": "marcos_lm600",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 500,
+      "weight_kg": 1050,
+      "top_speed_kph": 312,
+      "drivetrain": "RWD",
+      "engine": "6.0L Chevrolet V8",
+      "downforce": 84,
+      "handling": 81,
+      "braking": 79,
+      "power_to_weight": 476.2,
+      "accel_0_100s": 3.5
+    },
+    "description": "A lightweight British underdog in the BPR Global GT Series, built around a tube-frame chassis and a big American V8. Punched above its budget against the works hypercars.",
+    "mod_search_hint": "Marcos LM600 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 476.2,
+      "balanced_ptw": 476.2
+    }
+  },
+  {
+    "id": "venturi_400_gtr",
+    "display_name": "Venturi 400 GTR",
+    "manufacturer": "Venturi",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1997
+    ],
+    "class": "GT1",
+    "ac_model": "venturi_400_gtr",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 500,
+      "weight_kg": 1050,
+      "top_speed_kph": 312,
+      "drivetrain": "RWD",
+      "engine": "3.0L Twin-Turbo V6",
+      "downforce": 84,
+      "handling": 81,
+      "braking": 79,
+      "power_to_weight": 476.2,
+      "accel_0_100s": 3.5
+    },
+    "description": "A rare French entrant in the BPR GT1 ranks, the Venturi traded outright power for a slippery shape and a clever twin-turbo six. Best known for gritty privateer drives at Spa and Le Mans.",
+    "mod_search_hint": "Venturi 400 GTR AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 476.2,
+      "balanced_ptw": 476.2
+    }
+  },
+  {
+    "id": "callaway_corvette_lm_gt1",
+    "display_name": "Callaway Corvette LM GT1",
+    "manufacturer": "Callaway",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1997
+    ],
+    "class": "GT1",
+    "ac_model": "callaway_corvette_lm_gt1",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1150,
+      "top_speed_kph": 331,
+      "drivetrain": "RWD",
+      "engine": "6.2L Twin-Turbo V8",
+      "downforce": 84,
+      "handling": 76,
+      "braking": 76,
+      "power_to_weight": 521.7,
+      "accel_0_100s": 3.3
+    },
+    "description": "Reeves Callaway's heavily reworked Corvette took on Europe's GT1 establishment at its own game \u2014 twin-turbo power, a tube-frame chassis, and a typically American disregard for subtlety.",
+    "mod_search_hint": "Callaway Corvette LM GT1 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 521.7,
+      "balanced_ptw": 521.7
+    }
+  },
+  {
+    "id": "panoz_esperante_gtr1",
+    "display_name": "Panoz Esperante GTR-1",
+    "manufacturer": "Panoz",
+    "year": 1997,
+    "active_years": [
+      1997,
+      1998
+    ],
+    "class": "GT1",
+    "ac_model": "panoz_esperante_gtr1",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1100,
+      "top_speed_kph": 331,
+      "drivetrain": "RWD",
+      "engine": "6.0L Ford V8",
+      "downforce": 86,
+      "handling": 85,
+      "braking": 85,
+      "power_to_weight": 545.5,
+      "accel_0_100s": 3.2
+    },
+    "description": "Front-engined and proud of it. The Esperante GTR-1 looked like nothing else on the GT1 grid, and sounded better than almost anything \u2014 a genuine factory effort from Don Panoz's fledgling team.",
+    "mod_search_hint": "Panoz Esperante GTR-1 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 545.5,
+      "balanced_ptw": 545.5
+    }
+  },
+  {
+    "id": "porsche_911_gt2_993",
+    "display_name": "Porsche 911 GT2 (993)",
+    "manufacturer": "Porsche",
+    "year": 1996,
+    "active_years": [
+      1995,
+      1998
+    ],
+    "class": "GT2",
+    "ac_model": "porsche_911_gt2_993",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 450,
+      "weight_kg": 1100,
+      "top_speed_kph": 299,
+      "drivetrain": "RWD",
+      "engine": "3.6L Twin-Turbo Flat-6",
+      "downforce": 75,
+      "handling": 72,
+      "braking": 72,
+      "power_to_weight": 409.1,
+      "accel_0_100s": 3.8
+    },
+    "description": "The road-legal 993 GT2 turned race car, built for privateers who wanted GT1 looks without the GT1 budget. A staple of BPR, FIA GT2 and IMSA grids throughout the mid-to-late '90s.",
+    "mod_search_hint": "Porsche 911 GT2 993 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 409.1,
+      "balanced_ptw": 409.1
+    }
+  },
+  {
+    "id": "ferrari_f40_lm",
+    "display_name": "Ferrari F40 LM",
+    "manufacturer": "Ferrari",
+    "year": 1994,
+    "active_years": [
+      1995,
+      1996
+    ],
+    "class": "GT2",
+    "ac_model": "ferrari_f40_lm",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 700,
+      "weight_kg": 1100,
+      "top_speed_kph": 347,
+      "drivetrain": "RWD",
+      "engine": "2.9L Twin-Turbo V8",
+      "downforce": 74,
+      "handling": 66,
+      "braking": 66,
+      "power_to_weight": 636.4,
+      "accel_0_100s": 3.0
+    },
+    "description": "The competizione version of Ferrari's '80s icon, still scrapping for GT2 podiums well into the BPR Global GT Series era. Brutal turbo power wrapped in a chassis that demands respect.",
+    "mod_search_hint": "Ferrari F40 LM AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 120,
+      "restrictor_pct": 12,
+      "real_ptw": 636.4,
+      "balanced_ptw": 504.9
+    }
+  },
+  {
+    "id": "bmw_m3_gtr_e36",
+    "display_name": "BMW M3 GTR (E36)",
+    "manufacturer": "BMW",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1996
+    ],
+    "class": "GT2",
+    "ac_model": "bmw_m3_gtr_e36",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 330,
+      "weight_kg": 1050,
+      "top_speed_kph": 270,
+      "drivetrain": "RWD",
+      "engine": "3.2L Inline-6",
+      "downforce": 74,
+      "handling": 71,
+      "braking": 69,
+      "power_to_weight": 314.3,
+      "accel_0_100s": 4.5
+    },
+    "description": "A one-off factory effort for the N\u00fcrburgring 24 Hours, built on the bones of BMW's all-conquering touring car. Proof that a well-driven E36 could embarrass cars twice its budget.",
+    "mod_search_hint": "BMW M3 GTR E36 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 314.3,
+      "balanced_ptw": 314.3
+    }
+  },
+  {
+    "id": "lamborghini_diablo_gtr",
+    "display_name": "Lamborghini Diablo GTR",
+    "manufacturer": "Lamborghini",
+    "year": 1999,
+    "active_years": [
+      1999,
+      2000
+    ],
+    "class": "GT2",
+    "ac_model": "lamborghini_diablo_gtr",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 590,
+      "weight_kg": 1100,
+      "top_speed_kph": 327,
+      "drivetrain": "RWD",
+      "engine": "6.0L V12",
+      "downforce": 79,
+      "handling": 90,
+      "braking": 90,
+      "power_to_weight": 536.4,
+      "accel_0_100s": 3.3
+    },
+    "description": "Lamborghini's one-make Diablo GTR Cup put a screaming V12 supercar within reach of gentleman racers, and a handful found their way into full FIA GT2 competition.",
+    "mod_search_hint": "Lamborghini Diablo GTR AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 120,
+      "restrictor_pct": 8,
+      "real_ptw": 536.4,
+      "balanced_ptw": 444.9
+    }
+  },
+  {
+    "id": "tvr_cerbera_speed6_gt2",
+    "display_name": "TVR Cerbera Speed 6 GT2",
+    "manufacturer": "TVR",
+    "year": 1998,
+    "active_years": [
+      1998,
+      2000
+    ],
+    "class": "GT2",
+    "ac_model": "tvr_cerbera_speed6_gt2",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 450,
+      "weight_kg": 1050,
+      "top_speed_kph": 299,
+      "drivetrain": "RWD",
+      "engine": "4.5L Speed Six Inline-6",
+      "downforce": 78,
+      "handling": 89,
+      "braking": 87,
+      "power_to_weight": 428.6,
+      "accel_0_100s": 3.7
+    },
+    "description": "No driver aids, no compromise \u2014 pure British TVR brutality. The Cerbera's bespoke straight-six and feather weight made it a handful and a half on cold tyres.",
+    "mod_search_hint": "TVR Cerbera Speed 6 GT2 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 428.6,
+      "balanced_ptw": 428.6
+    }
+  },
+  {
+    "id": "marcos_mantis_gt2",
+    "display_name": "Marcos Mantis GT2",
+    "manufacturer": "Marcos",
+    "year": 1997,
+    "active_years": [
+      1997,
+      2000
+    ],
+    "class": "GT2",
+    "ac_model": "marcos_mantis_gt2",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 450,
+      "weight_kg": 1000,
+      "top_speed_kph": 299,
+      "drivetrain": "RWD",
+      "engine": "5.0L Chevrolet V8",
+      "downforce": 76,
+      "handling": 89,
+      "braking": 83,
+      "power_to_weight": 450.0,
+      "accel_0_100s": 3.6
+    },
+    "description": "Marcos's second crack at GT racing in the '90s, built lighter and sharper than the LM600 with a Chevy small-block doing the heavy lifting.",
+    "mod_search_hint": "Marcos Mantis GT2 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 12,
+      "restrictor_pct": 0,
+      "real_ptw": 450.0,
+      "balanced_ptw": 444.7
+    }
+  },
+  {
+    "id": "porsche_911_gt3_r_996",
+    "display_name": "Porsche 911 GT3 R (996)",
+    "manufacturer": "Porsche",
+    "year": 1999,
+    "active_years": [
+      1999,
+      2000
+    ],
+    "class": "GT2",
+    "ac_model": "porsche_911_gt3_r_996",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 460,
+      "weight_kg": 1100,
+      "top_speed_kph": 301,
+      "drivetrain": "RWD",
+      "engine": "3.6L Flat-6",
+      "downforce": 79,
+      "handling": 90,
+      "braking": 90,
+      "power_to_weight": 418.2,
+      "accel_0_100s": 3.8
+    },
+    "description": "Porsche's first 996-generation GT racer, naturally-aspirated and beautifully balanced. The blueprint for two decades of customer GT3 racing started right here.",
+    "mod_search_hint": "Porsche 911 GT3 R 996 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 418.2,
+      "balanced_ptw": 418.2
+    }
+  },
+  {
+    "id": "dodge_viper_gts_r",
+    "display_name": "Dodge Viper GTS-R",
+    "manufacturer": "Dodge",
+    "year": 1997,
+    "active_years": [
+      1996,
+      2000
+    ],
+    "class": "GTS",
+    "ac_model": "dodge_viper_gts_r",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1300,
+      "top_speed_kph": 315,
+      "drivetrain": "RWD",
+      "engine": "8.0L V10",
+      "downforce": 72,
+      "handling": 62,
+      "braking": 68,
+      "power_to_weight": 461.5,
+      "accel_0_100s": 3.6
+    },
+    "description": "Ten cylinders, no subtlety. The Viper GTS-R became the face of American GT racing through the late '90s, a fixture at Le Mans, Daytona and Sebring alike.",
+    "mod_search_hint": "Dodge Viper GTS-R AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 14,
+      "restrictor_pct": 0,
+      "real_ptw": 461.5,
+      "balanced_ptw": 456.6
+    }
+  },
+  {
+    "id": "chevrolet_corvette_c5r",
+    "display_name": "Chevrolet Corvette C5-R",
+    "manufacturer": "Chevrolet",
+    "year": 1999,
+    "active_years": [
+      1999,
+      2000
+    ],
+    "class": "GTS",
+    "ac_model": "chevrolet_corvette_c5r",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1250,
+      "top_speed_kph": 315,
+      "drivetrain": "RWD",
+      "engine": "7.0L V8",
+      "downforce": 75,
+      "handling": 79,
+      "braking": 83,
+      "power_to_weight": 480.0,
+      "accel_0_100s": 3.5
+    },
+    "description": "GM's factory return to GT racing, debuting at the end of the '90s and immediately setting the GTS class standard for pace and reliability heading into the new millennium.",
+    "mod_search_hint": "Chevrolet Corvette C5-R AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 64,
+      "restrictor_pct": 0,
+      "real_ptw": 480.0,
+      "balanced_ptw": 456.6
+    }
+  },
+  {
+    "id": "shelby_series_1",
+    "display_name": "Shelby Series 1",
+    "manufacturer": "Shelby",
+    "year": 1999,
+    "active_years": [
+      1999,
+      2000
+    ],
+    "class": "GTS",
+    "ac_model": "shelby_series_1",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 500,
+      "weight_kg": 1150,
+      "top_speed_kph": 296,
+      "drivetrain": "RWD",
+      "engine": "4.0L Aluminum V8",
+      "downforce": 75,
+      "handling": 88,
+      "braking": 88,
+      "power_to_weight": 434.8,
+      "accel_0_100s": 3.7
+    },
+    "description": "Carroll Shelby's last great roadster, built with Oldsmobile Aurora prototype know-how. A handful of race-prepared examples found their way onto American GTS grids.",
+    "mod_search_hint": "Shelby Series 1 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 434.8,
+      "balanced_ptw": 434.8
+    }
+  },
+  {
+    "id": "oldsmobile_aurora_gts1",
+    "display_name": "Oldsmobile Aurora GTS-1",
+    "manufacturer": "Oldsmobile",
+    "year": 1996,
+    "active_years": [
+      1995,
+      1999
+    ],
+    "class": "GTS",
+    "ac_model": "oldsmobile_aurora_gts1",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 600,
+      "weight_kg": 1150,
+      "top_speed_kph": 316,
+      "drivetrain": "RWD",
+      "engine": "4.0L Aurora V8",
+      "downforce": 71,
+      "handling": 69,
+      "braking": 69,
+      "power_to_weight": 521.7,
+      "accel_0_100s": 3.3
+    },
+    "description": "Riley & Scott-built and GM-backed, the Aurora GTS-1 was the car to beat in Professional Sports Car Racing's top GT class through the mid-'90s.",
+    "mod_search_hint": "Oldsmobile Aurora GTS1 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 120,
+      "restrictor_pct": 3,
+      "real_ptw": 521.7,
+      "balanced_ptw": 458.3
+    }
+  },
+  {
+    "id": "saleen_mustang_sr",
+    "display_name": "Saleen Mustang SR",
+    "manufacturer": "Saleen",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1998
+    ],
+    "class": "GTS",
+    "ac_model": "saleen_mustang_sr",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 480,
+      "weight_kg": 1150,
+      "top_speed_kph": 293,
+      "drivetrain": "RWD",
+      "engine": "5.8L Ford V8",
+      "downforce": 70,
+      "handling": 63,
+      "braking": 62,
+      "power_to_weight": 417.4,
+      "accel_0_100s": 3.8
+    },
+    "description": "Steve Saleen's first foray into GT racing, built around a thoroughly reworked Mustang shell. A regular IMSA GTS-1 and GTS-2 class contender through the mid-'90s.",
+    "mod_search_hint": "Saleen Mustang SR AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 417.4,
+      "balanced_ptw": 417.4
+    }
+  },
+  {
+    "id": "panoz_esperante_gts",
+    "display_name": "Panoz Esperante GTS",
+    "manufacturer": "Panoz",
+    "year": 1998,
+    "active_years": [
+      1998,
+      2000
+    ],
+    "class": "GTS",
+    "ac_model": "panoz_esperante_gts",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 450,
+      "weight_kg": 1180,
+      "top_speed_kph": 286,
+      "drivetrain": "RWD",
+      "engine": "4.6L Ford V8",
+      "downforce": 74,
+      "handling": 79,
+      "braking": 80,
+      "power_to_weight": 381.4,
+      "accel_0_100s": 4.0
+    },
+    "description": "The production-bodied sibling to the GTR-1 prototype \u2014 front-engined, roadster-styled, and a regular fixture in the GTS ranks of the brand-new American Le Mans Series.",
+    "mod_search_hint": "Panoz Esperante GTS AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 381.4,
+      "balanced_ptw": 381.4
+    }
+  },
+  {
+    "id": "honda_nsx_gt",
+    "display_name": "Honda NSX GT",
+    "manufacturer": "Honda",
+    "year": 1999,
+    "active_years": [
+      1997,
+      2000
+    ],
+    "class": "GTU",
+    "ac_model": "honda_nsx_gt",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 450,
+      "weight_kg": 1050,
+      "top_speed_kph": 291,
+      "drivetrain": "RWD",
+      "engine": "3.0L V6",
+      "downforce": 61,
+      "handling": 68,
+      "braking": 76,
+      "power_to_weight": 428.6,
+      "accel_0_100s": 3.7
+    },
+    "description": "Honda's mid-engined supercar turned race car, equally at home carving up a road course as it was on the showroom floor. A nimble GT2/GTU-class threat wherever it raced.",
+    "mod_search_hint": "Honda NSX GT AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 120,
+      "restrictor_pct": 12,
+      "real_ptw": 428.6,
+      "balanced_ptw": 338.5
+    }
+  },
+  {
+    "id": "lotus_elise_gt1",
+    "display_name": "Lotus Elise GT1",
+    "manufacturer": "Lotus",
+    "year": 1997,
+    "active_years": [
+      1996,
+      2000
+    ],
+    "class": "GTU",
+    "ac_model": "lotus_elise_gt1",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 190,
+      "weight_kg": 700,
+      "top_speed_kph": 219,
+      "drivetrain": "RWD",
+      "engine": "1.8L Inline-4",
+      "downforce": 58,
+      "handling": 92,
+      "braking": 92,
+      "power_to_weight": 271.4,
+      "accel_0_100s": 4.9
+    },
+    "description": "Don't let the name fool you \u2014 this featherweight one-make racer is built for cornering speed, not straight-line drama. Pound for pound, one of the sharpest handling cars on any GTU grid.",
+    "mod_search_hint": "Lotus Elise GT1 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 271.4,
+      "balanced_ptw": 271.4
+    }
+  },
+  {
+    "id": "porsche_boxster_cup",
+    "display_name": "Porsche Boxster S Cup",
+    "manufacturer": "Porsche",
+    "year": 1999,
+    "active_years": [
+      1997,
+      2000
+    ],
+    "class": "GTU",
+    "ac_model": "porsche_boxster_cup",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 220,
+      "weight_kg": 1180,
+      "top_speed_kph": 230,
+      "drivetrain": "RWD",
+      "engine": "2.5L Flat-6",
+      "downforce": 61,
+      "handling": 62,
+      "braking": 71,
+      "power_to_weight": 186.4,
+      "accel_0_100s": 6.1
+    },
+    "description": "Porsche's mid-engined one-make Cup car, built to give privateers an affordable, reliable step into wheel-to-wheel GT racing.",
+    "mod_search_hint": "Porsche Boxster S Cup AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 186.4,
+      "balanced_ptw": 186.4
+    }
+  },
+  {
+    "id": "bmw_m3_e36_cup",
+    "display_name": "BMW M3 (E36) Cup",
+    "manufacturer": "BMW",
+    "year": 1997,
+    "active_years": [
+      1995,
+      1999
+    ],
+    "class": "GTU",
+    "ac_model": "bmw_m3_e36_cup",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 286,
+      "weight_kg": 1150,
+      "top_speed_kph": 251,
+      "drivetrain": "RWD",
+      "engine": "3.2L Inline-6",
+      "downforce": 58,
+      "handling": 58,
+      "braking": 62,
+      "power_to_weight": 248.7,
+      "accel_0_100s": 5.1
+    },
+    "description": "The E36 M3 in one-make Cup trim \u2014 a proving ground for touring car talent and a regular sight in privateer GTU fields throughout the late '90s.",
+    "mod_search_hint": "BMW M3 E36 Cup AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 248.7,
+      "balanced_ptw": 248.7
+    }
+  },
+  {
+    "id": "mitsubishi_eclipse_gst_race",
+    "display_name": "Mitsubishi Eclipse GS-T Race",
+    "manufacturer": "Mitsubishi",
+    "year": 1998,
+    "active_years": [
+      1996,
+      1999
+    ],
+    "class": "GTU",
+    "ac_model": "mitsubishi_eclipse_gst_race",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 280,
+      "weight_kg": 1100,
+      "top_speed_kph": 249,
+      "drivetrain": "FWD",
+      "engine": "2.0L 4G63T Turbo Inline-4",
+      "downforce": 60,
+      "handling": 60,
+      "braking": 63,
+      "power_to_weight": 254.5,
+      "accel_0_100s": 5.4
+    },
+    "description": "Front-wheel-drive in a GT race? The Eclipse proves it works. Developed from the road car that launched a thousand tuner builds, the race-spec Eclipse brings underdog excitement to every grid it enters.",
+    "mod_search_hint": "Mitsubishi Eclipse race AC mod",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 254.5,
+      "balanced_ptw": 254.5
+    }
+  },
+  {
+    "id": "mazda_rx7_gtu",
+    "display_name": "Mazda RX-7 GTU",
+    "manufacturer": "Mazda",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1998
+    ],
+    "class": "GTU",
+    "ac_model": "mazda_rx7_gtu",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 380,
+      "weight_kg": 1000,
+      "top_speed_kph": 276,
+      "drivetrain": "RWD",
+      "engine": "1.3L Twin-Turbo Rotary",
+      "downforce": 56,
+      "handling": 61,
+      "braking": 59,
+      "power_to_weight": 380.0,
+      "accel_0_100s": 4.0
+    },
+    "description": "The rotary scream that defined IMSA's GTU class for over a decade. Light, agile, and always punching above its displacement on paper.",
+    "mod_search_hint": "Mazda RX-7 GTU AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 120,
+      "restrictor_pct": 12,
+      "real_ptw": 380.0,
+      "balanced_ptw": 298.6
+    }
+  },
+  {
+    "id": "nissan_240sx_gtu",
+    "display_name": "Nissan 240SX GTU",
+    "manufacturer": "Nissan",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1997
+    ],
+    "class": "GTU",
+    "ac_model": "nissan_240sx_gtu",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 350,
+      "weight_kg": 1020,
+      "top_speed_kph": 269,
+      "drivetrain": "RWD",
+      "engine": "2.0L Turbo Inline-4",
+      "downforce": 56,
+      "handling": 59,
+      "braking": 58,
+      "power_to_weight": 343.1,
+      "accel_0_100s": 4.3
+    },
+    "description": "A rear-wheel-drive privateer favourite in IMSA's smaller GT classes, prized for its forgiving balance and low running costs compared to the exotic competition.",
+    "mod_search_hint": "Nissan 240SX GTU AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 120,
+      "restrictor_pct": 2,
+      "real_ptw": 343.1,
+      "balanced_ptw": 300.9
+    }
+  },
+  {
+    "id": "porsche_911_carrera_rsr_993",
+    "display_name": "Porsche 911 Carrera RSR (993)",
+    "manufacturer": "Porsche",
+    "year": 1996,
+    "active_years": [
+      1995,
+      1998
+    ],
+    "class": "GTU",
+    "ac_model": "porsche_911_carrera_rsr_993",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 350,
+      "weight_kg": 1080,
+      "top_speed_kph": 269,
+      "drivetrain": "RWD",
+      "engine": "3.8L Flat-6",
+      "downforce": 57,
+      "handling": 59,
+      "braking": 60,
+      "power_to_weight": 324.1,
+      "accel_0_100s": 4.4
+    },
+    "description": "The natural step up from Cup-car racing \u2014 a lightly turbocharged, naturally-aspirated 993 built for privateers who wanted a genuine factory-derived racer without the GT2 price tag.",
+    "mod_search_hint": "Porsche 911 Carrera RSR 993 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 87,
+      "restrictor_pct": 0,
+      "real_ptw": 324.1,
+      "balanced_ptw": 299.9
+    }
+  },
+  {
+    "id": "acura_integra_type_r_gtu",
+    "display_name": "Acura Integra Type R",
+    "manufacturer": "Acura",
+    "year": 1997,
+    "active_years": [
+      1997,
+      1999
+    ],
+    "class": "GTU",
+    "ac_model": "acura_integra_type_r_gtu",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 280,
+      "weight_kg": 980,
+      "top_speed_kph": 249,
+      "drivetrain": "FWD",
+      "engine": "1.8L VTEC Inline-4",
+      "downforce": 58,
+      "handling": 64,
+      "braking": 64,
+      "power_to_weight": 285.7,
+      "accel_0_100s": 5.0
+    },
+    "description": "Built on one of the great front-wheel-drive chassis of the '90s, the Type R's high-revving VTEC engine made it a giant-killer in the smallest GT classes.",
+    "mod_search_hint": "Acura Integra Type R race AC mod",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 285.7,
+      "balanced_ptw": 285.7
+    }
+  },
+  {
+    "id": "vector_m12_gt1",
+    "display_name": "Vector M12 GT1",
+    "manufacturer": "Vector",
+    "year": 1996,
+    "active_years": [
+      1996,
+      1999
+    ],
+    "class": "GT1",
+    "ac_model": "vector_m12_gt1",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 510,
+      "weight_kg": 1230,
+      "top_speed_kph": 314,
+      "drivetrain": "RWD",
+      "engine": "5.7L Lamborghini-derived V12",
+      "downforce": 85,
+      "handling": 76,
+      "braking": 78,
+      "power_to_weight": 414.6,
+      "accel_0_100s": 3.8
+    },
+    "description": "America's answer to the European hypercar set, the Vector M12 borrowed its V12 from Lamborghini and wrapped it in a wedge-shaped body built for the GT1 grid.",
+    "mod_search_hint": "Vector M12 GT1 AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 414.6,
+      "balanced_ptw": 414.6
+    }
+  },
+  {
+    "id": "mosler_raptor_gts",
+    "display_name": "Mosler Raptor",
+    "manufacturer": "Mosler",
+    "year": 1995,
+    "active_years": [
+      1995,
+      1999
+    ],
+    "class": "GTS",
+    "ac_model": "mosler_raptor_gts",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 450,
+      "weight_kg": 1050,
+      "top_speed_kph": 287,
+      "drivetrain": "RWD",
+      "engine": "5.7L Chevrolet V8",
+      "downforce": 70,
+      "handling": 73,
+      "braking": 68,
+      "power_to_weight": 428.6,
+      "accel_0_100s": 3.7
+    },
+    "description": "Descended from the Consulier GTP, Warren Mosler's featherweight composite racer traded outright power for a punishing power-to-weight ratio in IMSA's GTS ranks.",
+    "mod_search_hint": "Mosler Raptor AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 428.6,
+      "balanced_ptw": 428.6
+    }
+  },
+  {
+    "id": "callaway_c7r",
+    "display_name": "Callaway C7R",
+    "manufacturer": "Callaway",
+    "year": 1997,
+    "active_years": [
+      1997,
+      2000
+    ],
+    "class": "GT2",
+    "ac_model": "callaway_c7r",
+    "ac_skin": "default",
+    "specs": {
+      "power_hp": 465,
+      "weight_kg": 1150,
+      "top_speed_kph": 302,
+      "drivetrain": "RWD",
+      "engine": "6.2L Chevrolet V8",
+      "downforce": 76,
+      "handling": 73,
+      "braking": 76,
+      "power_to_weight": 404.3,
+      "accel_0_100s": 3.9
+    },
+    "description": "Callaway's second-generation Corvette racer dropped into GT2 as the C5-based factory effort built momentum, a fixture of the FIA GT and ALMS grids into 2000.",
+    "mod_search_hint": "Callaway C7R AC mod RaceDepartment",
+    "bundled": false,
+    "bop": {
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
+      "real_ptw": 404.3,
+      "balanced_ptw": 404.3
+    }
+  }
+]

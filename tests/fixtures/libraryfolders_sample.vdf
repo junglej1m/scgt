@@ -1,0 +1,18 @@
+"libraryfolders"
+{
+	"contentstatsid"		"-1234567890"
+	"1"
+	{
+		"path"		"D:\\SteamLibrary"
+		"label"		""
+		"mounted"		"1"
+		"contentid"		"1234567890"
+	}
+	"2"
+	{
+		"path"		"E:\\Games\\Steam"
+		"label"		"Games SSD"
+		"mounted"		"1"
+		"contentid"		"9876543210"
+	}
+}

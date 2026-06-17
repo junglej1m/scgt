@@ -1,0 +1,47 @@
+[
+  {
+    "id": "P1",
+    "display_name": "P1",
+    "full_name": "Le Mans Prototype Class 1",
+    "color": [80, 200, 255],
+    "description": "Purpose-built open and closed prototypes developed for Le Mans endurance racing. The fastest cars on any circuit.",
+    "min_power_hp": 550,
+    "max_weight_kg": 1100
+  },
+  {
+    "id": "GT1",
+    "display_name": "GT1",
+    "full_name": "Grand Touring Class 1",
+    "color": [212, 175, 55],
+    "description": "The premier GT class featuring factory-prototype hypercars from McLaren, Mercedes and Porsche.",
+    "min_power_hp": 500,
+    "max_weight_kg": 1250
+  },
+  {
+    "id": "GT2",
+    "display_name": "GT2",
+    "full_name": "Grand Touring Class 2",
+    "color": [192, 195, 200],
+    "description": "Production-based GT cars delivering a perfect balance of speed and accessibility.",
+    "min_power_hp": 300,
+    "max_weight_kg": 1250
+  },
+  {
+    "id": "GTS",
+    "display_name": "GTS",
+    "full_name": "Grand Touring Sport",
+    "color": [205, 127, 50],
+    "description": "American muscle meets European engineering. High-powered touring cars with broad appeal.",
+    "min_power_hp": 300,
+    "max_weight_kg": 1350
+  },
+  {
+    "id": "GTU",
+    "display_name": "GTU",
+    "full_name": "Grand Touring Under",
+    "color": [140, 185, 240],
+    "description": "Lightweight, nimble GT machinery — pure driving at its finest.",
+    "min_power_hp": 150,
+    "max_weight_kg": 1350
+  }
+]

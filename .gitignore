@@ -1,0 +1,14 @@
+build/
+dist/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Fetched/generated build-time assets — regenerate via tools/fetch_assets.py
+# and tools/generate_sounds.py before packaging.
+assets/fonts/*.ttf
+assets/sounds/*.wav
+
+# Licensed mod content for base-pack builds — never committed to the OSS repo.
+bundled_content/

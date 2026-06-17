@@ -1,0 +1,110 @@
+{
+  "championships": [
+    {
+      "id": "imsa_gt_world",
+      "display_name": "IMSA GT World Championship",
+      "short_name": "GT World",
+      "description": "The premier GT championship spanning six legendary American circuits. All four GT classes compete simultaneously. Points are awarded separately per class.",
+      "seasons": [
+        {
+          "year": 1997,
+          "rounds": [
+            {"track_id": "daytona",       "laps": 10, "classes": ["GT1","GT2","GTS","GTU"], "name": "Daytona GT 300"},
+            {"track_id": "sebring",       "laps": 8,  "classes": ["GT1","GT2","GTS","GTU"], "name": "Sebring GT Classic"},
+            {"track_id": "laguna_seca",   "laps": 15, "classes": ["GT1","GT2","GTS","GTU"], "name": "Laguna Seca GT Prix"},
+            {"track_id": "road_atlanta",  "laps": 12, "classes": ["GT1","GT2","GTS","GTU"], "name": "Road Atlanta 500"},
+            {"track_id": "watkins_glen",  "laps": 9,  "classes": ["GT1","GT2","GTS","GTU"], "name": "Glen GT Sprint"},
+            {"track_id": "mid_ohio",      "laps": 13, "classes": ["GT1","GT2","GTS","GTU"], "name": "Mid-Ohio GT Finale"}
+          ]
+        }
+      ],
+      "points_table": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+      "grid_size": 20,
+      "ai_level": 90
+    },
+    {
+      "id": "fia_gt_world",
+      "display_name": "FIA GT World Cup",
+      "short_name": "FIA GT",
+      "description": "A global championship taking GT1 machinery across the world's greatest circuits. Six rounds spanning Europe, North America and Japan's legendary venues.",
+      "seasons": [
+        {
+          "year": 1997,
+          "rounds": [
+            {"track_id": "brands_hatch",  "laps": 11, "classes": ["GT1"], "name": "Brands Hatch GT1 Cup"},
+            {"track_id": "spa",           "laps": 7,  "classes": ["GT1"], "name": "Spa GT1 Championship"},
+            {"track_id": "silverstone",   "laps": 8,  "classes": ["GT1"], "name": "British GT1 Grand Prix"},
+            {"track_id": "monza",         "laps": 8,  "classes": ["GT1"], "name": "Italian GT1 Classic"},
+            {"track_id": "laguna_seca",   "laps": 15, "classes": ["GT1"], "name": "Californian GT1 Trophy"},
+            {"track_id": "nurburgring_gp","laps": 9,  "classes": ["GT1"], "name": "German GT1 Finale"}
+          ]
+        }
+      ],
+      "points_table": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+      "grid_size": 14,
+      "ai_level": 94
+    },
+    {
+      "id": "le_mans_series",
+      "display_name": "Le Mans Endurance Series",
+      "short_name": "LM Series",
+      "description": "The ultimate endurance championship. P1 prototypes and GT1 machinery share the grid across circuits that demand precision and strategic thinking as much as outright speed.",
+      "seasons": [
+        {
+          "year": 1999,
+          "rounds": [
+            {"track_id": "monza",         "laps": 8,  "classes": ["P1","GT1"], "name": "Monza 1000km"},
+            {"track_id": "silverstone",   "laps": 8,  "classes": ["P1","GT1"], "name": "Silverstone 1000km"},
+            {"track_id": "spa",           "laps": 7,  "classes": ["P1","GT1"], "name": "Spa 1000km"},
+            {"track_id": "nurburgring_gp","laps": 9,  "classes": ["P1","GT1"], "name": "Nürburgring 1000km"},
+            {"track_id": "road_atlanta",  "laps": 12, "classes": ["P1","GT1"], "name": "Petit Le Mans"},
+            {"track_id": "le_mans",       "laps": 4,  "classes": ["P1","GT1"], "name": "24 Heures du Mans Sprint"}
+          ]
+        }
+      ],
+      "points_table": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+      "grid_size": 18,
+      "ai_level": 92
+    },
+    {
+      "id": "gt1_invitational",
+      "display_name": "GT1 Invitational Series",
+      "short_name": "GT1 Cup",
+      "description": "An exclusive championship reserved for the fastest GT1-class machinery. Four rounds at the most prestigious circuits, winner takes all.",
+      "seasons": [
+        {
+          "year": 1997,
+          "rounds": [
+            {"track_id": "laguna_seca",  "laps": 15, "classes": ["GT1"], "name": "Laguna Seca Invitational"},
+            {"track_id": "daytona",      "laps": 10, "classes": ["GT1"], "name": "Daytona Invitational"},
+            {"track_id": "watkins_glen", "laps": 9,  "classes": ["GT1"], "name": "Glen Invitational"},
+            {"track_id": "road_atlanta", "laps": 12, "classes": ["GT1"], "name": "Atlanta Invitational Final"}
+          ]
+        }
+      ],
+      "points_table": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+      "grid_size": 12,
+      "ai_level": 95
+    },
+    {
+      "id": "gts_american",
+      "display_name": "American GTS Challenge",
+      "short_name": "GTS Challenge",
+      "description": "Big power, American muscle. The GTS Challenge is a barnstorming tour of the USA's finest circuits with Vipers, Corvettes and Porsches going door to door.",
+      "seasons": [
+        {
+          "year": 1997,
+          "rounds": [
+            {"track_id": "daytona",      "laps": 10, "classes": ["GTS"], "name": "Daytona GTS 300"},
+            {"track_id": "mid_ohio",     "laps": 13, "classes": ["GTS"], "name": "Mid-Ohio GTS Sprint"},
+            {"track_id": "sebring",      "laps": 8,  "classes": ["GTS"], "name": "Sebring GTS 200"},
+            {"track_id": "road_atlanta", "laps": 12, "classes": ["GTS"], "name": "Road Atlanta GTS Finale"}
+          ]
+        }
+      ],
+      "points_table": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+      "grid_size": 16,
+      "ai_level": 88
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Type": "RACE",
+  "Track": "ks_laguna_seca",
+  "Cars": [
+    {
+      "CarId": 0,
+      "Driver": { "Name": "Player", "Team": "", "Nation": "GBR" },
+      "Model": "mclaren_f1_gtr",
+      "BallastKG": 0,
+      "BestLap": 81234,
+      "TotalTime": 1218450,
+      "BestLapId": 3,
+      "Laps": [
+        { "LapTime": 84012, "Sectors": [27100, 28200, 28712], "Cuts": 0 },
+        { "LapTime": 82100, "Sectors": [26800, 27900, 27400], "Cuts": 0 },
+        { "LapTime": 81234, "Sectors": [26300, 27500, 27434], "Cuts": 0 }
+      ],
+      "HasPenalty": false,
+      "PenaltyTime": 0,
+      "LapPenalty": 0,
+      "Disqualified": false,
+      "RaceCompleted": true
+    }
+  ]
+}

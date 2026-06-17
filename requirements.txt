@@ -1,0 +1,3 @@
+pygame>=2.1.0
+psutil>=5.9.0
+pywin32>=305; sys_platform == 'win32'
