@@ -7,12 +7,18 @@ os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from core import roster, settings
+from core import bop, roster, settings
 from screens.race_config_screen import RaceConfigScreen
 
 
 def _gt1_pool():
     return [c for c in roster.load_cars() if c["class"] == "GT1"]
+
+
+def _season_gt1_bop(year):
+    field = [c for c in roster.cars_for_year(roster.load_cars(), year)
+             if c["class"] == "GT1"]
+    return bop.compute_field(field), {c["ac_model"]: c for c in field}
 
 
 class TestMixedCarGrid(unittest.TestCase):
@@ -37,23 +43,23 @@ class TestMixedCarGrid(unittest.TestCase):
         models = {c.model for c in config.ai_cars}
         self.assertGreater(len(models), 1)
 
-    def test_ai_cars_receive_bop_values_for_their_own_model(self):
+    def test_ai_cars_receive_season_relative_bop_for_their_own_model(self):
         screen = RaceConfigScreen(self.car, self.track)
         screen._ai_count = 25
         config = screen._build_config()
-        by_id = {c["id"]: c for c in roster.load_cars()}
+        expected, by_model = _season_gt1_bop(1997)
         for entry in config.ai_cars:
-            car_id = next(cid for cid, c in by_id.items() if c["ac_model"] == entry.model)
-            bop = by_id[car_id].get("bop", {})
-            self.assertEqual(entry.ballast, bop.get("ballast_kg", 0))
-            self.assertEqual(entry.restrictor, bop.get("restrictor_pct", 0))
+            r = expected[by_model[entry.model]["id"]]
+            self.assertEqual(entry.ballast, r.ballast_kg)
+            self.assertEqual(entry.restrictor, r.restrictor_pct)
 
-    def test_player_car_receives_its_own_bop_values(self):
+    def test_player_car_receives_season_relative_bop(self):
         screen = RaceConfigScreen(self.car, self.track)
         config = screen._build_config()
-        bop = self.car.get("bop", {})
-        self.assertEqual(config.player_car.ballast, bop.get("ballast_kg", 0))
-        self.assertEqual(config.player_car.restrictor, bop.get("restrictor_pct", 0))
+        expected, _ = _season_gt1_bop(1997)
+        r = expected[self.car["id"]]
+        self.assertEqual(config.player_car.ballast, r.ballast_kg)
+        self.assertEqual(config.player_car.restrictor, r.restrictor_pct)
 
 
 if __name__ == "__main__":

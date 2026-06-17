@@ -1,31 +1,16 @@
-"""Balance of Power (BoP) model for SCGT cars.
+"""Balance of Power (BoP) audit/report CLI for SCGT cars.
+
+The BoP *math* now lives in :mod:`core.bop` so it can be shared with the
+runtime grid builder (which computes BoP season-relative, against the cars
+actually racing a given year). This module is the offline tool: it reports
+the all-roster view, and ``--apply`` writes a frozen `bop` block into
+data/cars.json that serves as a cache/fallback and a human-readable record.
 
 Real GT/prototype championships use Balance of Power to keep a class of
-cars with very different real-world performance competitive against each
-other: a dominant car gets ballast (added weight, kg) and/or a power
-restrictor (a % cut to horsepower) to bring it in line with the rest of
-the field. Crucially, BoP only ever *slows the fast cars down* — there is
-no real-world (or in-game) lever to make a slow car faster, so a
-historically uncompetitive privateer entry stays exactly as slow as it
-really was.
-
-This module:
-  1. Rates every car's real, researched power-to-weight (hp/tonne) — the
-     standard metric BoP commissions key off — using the specs already in
-     data/cars.json (specs are unaffected by tools/perf_model.py's display
-     rescaling, so this is the honest physical number).
-  2. Within each class, finds the *competitive reference pace* — the class
-     median hp/tonne — rather than the fastest or slowest car. Using the
-     median means a single dominant outlier (or two) gets reined in without
-     dragging the whole class down to its weakest, most uncompetitive entry.
-  3. For any car whose pace exceeds the reference by more than the allowed
-     spread, solves for the ballast (preferred lever, used first, capped)
-     and — only if ballast alone cannot close the gap — a power restrictor
-     (used for the remainder, also capped) needed to bring it within the
-     allowed spread of the reference.
-  4. Cars within the allowed spread, and cars below the reference, are left
-     completely untouched: their real-world performance (and its real-world
-     competitive disadvantage, if any) is preserved.
+cars with very different real-world performance competitive: a dominant car
+gets ballast and/or a power restrictor to bring it in line. BoP only ever
+*slows the fast cars down* — a historically uncompetitive privateer entry
+stays exactly as slow as it really was.
 
 Usage:
     python tools/bop_model.py                  # audit report, all classes
@@ -33,141 +18,38 @@ Usage:
     python tools/bop_model.py --csv out.csv    # dump the full BoP table
     python tools/bop_model.py --apply          # write "bop" block into cars.json
 
-Tunables (see constants below): SPREAD, MAX_BALLAST_KG, MAX_RESTRICTOR_PCT.
+Tunables live in core/bop.py: SPREAD, MAX_BALLAST_KG, MAX_RESTRICTOR_PCT.
 """
 
 import argparse
 import json
 import os
-import statistics
 import sys
-from dataclasses import dataclass
 from typing import Dict, List, Optional
 
 _HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _CARS_PATH = os.path.join(_HERE, "data", "cars.json")
 
 sys.path.insert(0, _HERE)
-from tools import perf_model as pm  # noqa: E402  (needs sys.path tweak above)
 
-CLASSES = pm.CLASSES
-
-# How far above the class's competitive reference pace a car is allowed to
-# sit before BoP intervenes. 5% mirrors the tight windows real BoP
-# commissions target at the front of a class.
-SPREAD = 0.05
-
-# Ballast is the preferred BoP lever (closest to how GT3/GTE BoP tables
-# actually work) and is applied first, up to this cap, before any power
-# restrictor is used for the remainder of the required correction.
-MAX_BALLAST_KG = 120
-
-# Hard ceiling on power restriction — beyond this a car is flagged as
-# "could not be fully balanced within realistic limits" rather than
-# silently gutting its powerplant.
-MAX_RESTRICTOR_PCT = 12
-
-
-def power_to_weight(power_hp: float, weight_kg: float) -> float:
-    return power_hp / (weight_kg / 1000.0) if weight_kg else 0.0
-
-
-def effective_power_to_weight(power_hp: float, weight_kg: float,
-                               ballast_kg: float, restrictor_pct: float) -> float:
-    power_eff = power_hp * (1.0 - restrictor_pct / 100.0)
-    weight_eff = weight_kg + ballast_kg
-    return power_to_weight(power_eff, weight_eff)
-
-
-@dataclass
-class BopResult:
-    car_id: str
-    car_class: str
-    power_hp: int
-    weight_kg: int
-    real_ptw: float            # hp/tonne, untouched real-world figure
-    reference_ptw: float       # class median — the competitive target
-    target_ptw: float          # reference * (1 + SPREAD) — the allowed ceiling
-    ballast_kg: int
-    restrictor_pct: int
-    achieved_ptw: float        # ptw after applying ballast_kg/restrictor_pct
-    capped: bool                # True if max ballast+restrictor couldn't fully reach target
-
-    def as_bop_block(self) -> dict:
-        return {
-            "ballast_kg": self.ballast_kg,
-            "restrictor_pct": self.restrictor_pct,
-            "real_ptw": round(self.real_ptw, 1),
-            "balanced_ptw": round(self.achieved_ptw, 1),
-        }
-
-
-def solve_bop(power_hp: float, weight_kg: float, target_ptw: float,
-              max_ballast: int = MAX_BALLAST_KG,
-              max_restrictor: int = MAX_RESTRICTOR_PCT) -> (int, int, float, bool):
-    """Return (ballast_kg, restrictor_pct, achieved_ptw, capped)."""
-    current = power_to_weight(power_hp, weight_kg)
-    if current <= target_ptw:
-        return 0, 0, current, False
-
-    # Step 1: ballast alone.
-    needed_weight = power_hp / target_ptw * 1000.0
-    ballast_needed = needed_weight - weight_kg
-    if ballast_needed <= max_ballast:
-        ballast = int(round(ballast_needed))
-        achieved = power_to_weight(power_hp, weight_kg + ballast)
-        return ballast, 0, achieved, False
-
-    # Step 2: max ballast + restrictor for the remainder.
-    weight_eff = weight_kg + max_ballast
-    power_needed = target_ptw * weight_eff / 1000.0
-    restrictor_pct = (1.0 - power_needed / power_hp) * 100.0
-    capped = restrictor_pct > max_restrictor
-    restrictor_pct = min(restrictor_pct, max_restrictor)
-    restrictor = int(round(restrictor_pct))
-    achieved = effective_power_to_weight(power_hp, weight_kg, max_ballast, restrictor)
-    return max_ballast, restrictor, achieved, capped
-
-
-def compute_class(cars: List[dict]) -> List[BopResult]:
-    """Compute BoP for a single class's cars (all must share `class`)."""
-    ptws = []
-    for car in cars:
-        s = car["specs"]
-        ptws.append(power_to_weight(s["power_hp"], s["weight_kg"]))
-    reference = statistics.median(ptws)
-    target = reference * (1.0 + SPREAD)
-
-    results = []
-    for car, real_ptw in zip(cars, ptws):
-        s = car["specs"]
-        ballast, restrictor, achieved, capped = solve_bop(
-            s["power_hp"], s["weight_kg"], target)
-        results.append(BopResult(
-            car_id=car["id"],
-            car_class=car["class"],
-            power_hp=s["power_hp"],
-            weight_kg=s["weight_kg"],
-            real_ptw=real_ptw,
-            reference_ptw=reference,
-            target_ptw=target,
-            ballast_kg=ballast,
-            restrictor_pct=restrictor,
-            achieved_ptw=achieved,
-            capped=capped,
-        ))
-    return results
+# Re-exported so existing callers/tests can keep using tools.bop_model.* .
+from core.bop import (  # noqa: E402  (needs sys.path tweak above)
+    CLASSES,
+    SPREAD,
+    MAX_BALLAST_KG,
+    MAX_RESTRICTOR_PCT,
+    BopResult,
+    power_to_weight,
+    effective_power_to_weight,
+    solve_bop,
+    compute_class,
+    compute_field,
+)
 
 
 def compute_all(cars: List[dict]) -> Dict[str, BopResult]:
-    out: Dict[str, BopResult] = {}
-    for cls in CLASSES:
-        group = [c for c in cars if c["class"] == cls]
-        if not group:
-            continue
-        for r in compute_class(group):
-            out[r.car_id] = r
-    return out
+    """All-roster BoP view (each class balanced against its full roster)."""
+    return compute_field(cars)
 
 
 # ---------------------------------------------------------------------------
@@ -191,6 +73,7 @@ def report(cars: List[dict]) -> None:
         SPREAD, MAX_BALLAST_KG, MAX_RESTRICTOR_PCT))
     print("Reference pace = class median hp/tonne. Only cars above target get adjusted;")
     print("cars at or below the reference are left exactly as they really were.")
+    print("(Runtime BoP is computed season-relative; this report is the all-roster view.)")
     print("=" * 96)
 
     for cls in CLASSES:
@@ -206,13 +89,10 @@ def report(cars: List[dict]) -> None:
             "car", "real hp/t", "ballast", "restrict", "after", ""))
         cls_results.sort(key=lambda r: -r.real_ptw)
         for r in cls_results:
-            adjusted = r.ballast_kg or r.restrictor_pct
             flag = ""
             if r.capped:
                 flag = "  ** still {:.0f} hp/t over target after max BoP **".format(
                     r.achieved_ptw - r.target_ptw)
-            elif adjusted:
-                flag = ""
             print("{:<30} {:>8.0f} {:>7}kg {:>8}% {:>9.0f}{}".format(
                 r.car_id[:30], r.real_ptw, r.ballast_kg, r.restrictor_pct,
                 r.achieved_ptw, flag))

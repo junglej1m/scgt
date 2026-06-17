@@ -5,6 +5,7 @@ from screens.base_screen import BaseScreen
 from ui import theme
 from ui import font_manager as fm
 from ui.widgets import Button, MenuList, MenuItem
+from core import save_manager, settings
 from core.championship import ChampionshipManager
 
 
@@ -43,14 +44,40 @@ class ChampionshipScreen(BaseScreen):
             label="◀  BACK",
             on_click=self.pop,
         )
+        self._sync_start_label()
 
     def _select_champ(self, idx: int) -> None:
         self._selected_champ = idx
+        self._sync_start_label()
+
+    def _sync_start_label(self) -> None:
+        if not self._btn_start or not self._championships:
+            return
+        champ = self._championships[self._selected_champ]
+        self._btn_start.label = (
+            "RESUME SEASON  ▶" if self._has_save(champ["id"]) else "START SEASON  ▶")
+
+    @staticmethod
+    def _has_save(championship_id: str) -> bool:
+        return save_manager.read_save(championship_id, 0) is not None
 
     def _start_championship(self) -> None:
         if not self._championships:
             return
         champ = self._championships[self._selected_champ]
+
+        # Resume an existing season straight into the hub.
+        if self._has_save(champ["id"]):
+            mgr = ChampionshipManager()
+            if mgr.load(champ["id"], 0):
+                settings.set("season_year", mgr.state.season_year)
+                from screens.championship_hub_screen import ChampionshipHubScreen
+                self.push(ChampionshipHubScreen(mgr, slot=0))
+                return
+
+        # New season: lock the season year to the championship's era so the
+        # car/track roster the player picks from matches the field they race.
+        settings.set("season_year", self._mgr.default_season_year(champ["id"]))
         from screens.car_select_screen import CarSelectScreen
         self.push(CarSelectScreen(
             mode="championship",
@@ -103,7 +130,12 @@ class ChampionshipScreen(BaseScreen):
 
         name = fm.render(champ["display_name"], 28, theme.GOLD, bold=True, shadow=True)
         surface.blit(name, (x, y))
-        y += name.get_height() + 10
+        y += name.get_height() + 6
+
+        if champ.get("recommended"):
+            rec = fm.render("★ RECOMMENDED FOR NEW PLAYERS", 14, theme.GREEN, bold=True)
+            surface.blit(rec, (x, y))
+            y += rec.get_height() + 6
 
         desc_lines = _wrap_text(champ.get("description", ""), 46)
         for line in desc_lines:

@@ -24,12 +24,14 @@ GREEN        = (50,  200, 80)
 AMBER        = (255, 180, 20)
 
 # Class colours
+CLASS_P1     = (80, 200, 255)
 CLASS_GT1    = (212, 175, 55)
 CLASS_GT2    = (192, 195, 200)
 CLASS_GTS    = (205, 127, 50)
 CLASS_GTU    = (140, 185, 240)
 
 CLASS_COLORS = {
+    "P1":  CLASS_P1,
     "GT1": CLASS_GT1,
     "GT2": CLASS_GT2,
     "GTS": CLASS_GTS,

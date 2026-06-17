@@ -433,6 +433,7 @@
     },
     "description": "Born from the road-going hypercar, the F1 GTR dominated the BPR Global GT Series from its first season, winning the Le Mans 24 Hours outright in 1995 against purpose-built prototypes.",
     "mod_search_hint": "McLaren F1 GTR AC mod RaceDepartment",
+    "starter": true,
     "bundled": false,
     "bop": {
       "ballast_kg": 83,
@@ -501,6 +502,7 @@
     },
     "description": "Mercedes' factory GT1 silver arrow, dominant in the FIA GT Championship through 1997-98. Underneath the CLK road-car looks sits a full carbon-fibre racing prototype.",
     "mod_search_hint": "Mercedes CLK GTR AC mod RaceDepartment",
+    "starter": true,
     "bundled": false,
     "bop": {
       "ballast_kg": 0,
@@ -535,6 +537,7 @@
     },
     "description": "Evolution of Porsche's original GT1 concept with a revised aero package and a closer relationship to the road-going homologation special. A consistent Le Mans and FIA GT podium contender.",
     "mod_search_hint": "Porsche 911 GT1 97 AC mod RaceDepartment",
+    "starter": true,
     "bundled": false,
     "bop": {
       "ballast_kg": 0,
@@ -637,6 +640,7 @@
     },
     "description": "Britain's biggest, loudest GT1 entrant. The Storm's V12 bellow was unmistakable across the BPR and early FIA GT paddocks, even if outright pace never quite matched the factory teams.",
     "mod_search_hint": "Lister Storm GTL AC mod RaceDepartment",
+    "starter": true,
     "bundled": false,
     "bop": {
       "ballast_kg": 0,
@@ -671,6 +675,7 @@
     },
     "description": "A lightweight British underdog in the BPR Global GT Series, built around a tube-frame chassis and a big American V8. Punched above its budget against the works hypercars.",
     "mod_search_hint": "Marcos LM600 AC mod RaceDepartment",
+    "starter": true,
     "bundled": false,
     "bop": {
       "ballast_kg": 0,
@@ -739,6 +744,7 @@
     },
     "description": "Reeves Callaway's heavily reworked Corvette took on Europe's GT1 establishment at its own game \u2014 twin-turbo power, a tube-frame chassis, and a typically American disregard for subtlety.",
     "mod_search_hint": "Callaway Corvette LM GT1 AC mod RaceDepartment",
+    "starter": true,
     "bundled": false,
     "bop": {
       "ballast_kg": 0,
@@ -773,6 +779,7 @@
     },
     "description": "Front-engined and proud of it. The Esperante GTR-1 looked like nothing else on the GT1 grid, and sounded better than almost anything \u2014 a genuine factory effort from Don Panoz's fledgling team.",
     "mod_search_hint": "Panoz Esperante GTR-1 AC mod RaceDepartment",
+    "starter": true,
     "bundled": false,
     "bop": {
       "ballast_kg": 0,
@@ -800,8 +807,8 @@
       "drivetrain": "RWD",
       "engine": "3.6L Twin-Turbo Flat-6",
       "downforce": 75,
-      "handling": 72,
-      "braking": 72,
+      "handling": 71,
+      "braking": 71,
       "power_to_weight": 409.1,
       "accel_0_100s": 3.8
     },
@@ -828,25 +835,25 @@
     "ac_model": "ferrari_f40_lm",
     "ac_skin": "default",
     "specs": {
-      "power_hp": 700,
+      "power_hp": 600,
       "weight_kg": 1100,
-      "top_speed_kph": 347,
+      "top_speed_kph": 330,
       "drivetrain": "RWD",
       "engine": "2.9L Twin-Turbo V8",
       "downforce": 74,
       "handling": 66,
       "braking": 66,
-      "power_to_weight": 636.4,
-      "accel_0_100s": 3.0
+      "power_to_weight": 545.5,
+      "accel_0_100s": 3.2
     },
     "description": "The competizione version of Ferrari's '80s icon, still scrapping for GT2 podiums well into the BPR Global GT Series era. Brutal turbo power wrapped in a chassis that demands respect.",
     "mod_search_hint": "Ferrari F40 LM AC mod RaceDepartment",
     "bundled": false,
     "bop": {
       "ballast_kg": 120,
-      "restrictor_pct": 12,
-      "real_ptw": 636.4,
-      "balanced_ptw": 504.9
+      "restrictor_pct": 8,
+      "real_ptw": 545.5,
+      "balanced_ptw": 452.5
     }
   },
   {
@@ -868,8 +875,8 @@
       "drivetrain": "RWD",
       "engine": "3.2L Inline-6",
       "downforce": 74,
-      "handling": 71,
-      "braking": 69,
+      "handling": 70,
+      "braking": 68,
       "power_to_weight": 314.3,
       "accel_0_100s": 4.5
     },
@@ -902,8 +909,8 @@
       "drivetrain": "RWD",
       "engine": "6.0L V12",
       "downforce": 79,
-      "handling": 90,
-      "braking": 90,
+      "handling": 86,
+      "braking": 88,
       "power_to_weight": 536.4,
       "accel_0_100s": 3.3
     },
@@ -912,9 +919,9 @@
     "bundled": false,
     "bop": {
       "ballast_kg": 120,
-      "restrictor_pct": 8,
+      "restrictor_pct": 7,
       "real_ptw": 536.4,
-      "balanced_ptw": 444.9
+      "balanced_ptw": 449.8
     }
   },
   {
@@ -936,8 +943,8 @@
       "drivetrain": "RWD",
       "engine": "4.5L Speed Six Inline-6",
       "downforce": 78,
-      "handling": 89,
-      "braking": 87,
+      "handling": 85,
+      "braking": 85,
       "power_to_weight": 428.6,
       "accel_0_100s": 3.7
     },
@@ -970,8 +977,8 @@
       "drivetrain": "RWD",
       "engine": "5.0L Chevrolet V8",
       "downforce": 76,
-      "handling": 89,
-      "braking": 83,
+      "handling": 85,
+      "braking": 82,
       "power_to_weight": 450.0,
       "accel_0_100s": 3.6
     },
@@ -979,10 +986,10 @@
     "mod_search_hint": "Marcos Mantis GT2 AC mod RaceDepartment",
     "bundled": false,
     "bop": {
-      "ballast_kg": 12,
+      "ballast_kg": 0,
       "restrictor_pct": 0,
       "real_ptw": 450.0,
-      "balanced_ptw": 444.7
+      "balanced_ptw": 450.0
     }
   },
   {
@@ -1004,8 +1011,8 @@
       "drivetrain": "RWD",
       "engine": "3.6L Flat-6",
       "downforce": 79,
-      "handling": 90,
-      "braking": 90,
+      "handling": 86,
+      "braking": 88,
       "power_to_weight": 418.2,
       "accel_0_100s": 3.8
     },
@@ -1225,25 +1232,25 @@
   },
   {
     "id": "honda_nsx_gt",
-    "display_name": "Honda NSX GT",
+    "display_name": "Honda NSX GT2",
     "manufacturer": "Honda",
     "year": 1999,
     "active_years": [
       1997,
       2000
     ],
-    "class": "GTU",
+    "class": "GT2",
     "ac_model": "honda_nsx_gt",
     "ac_skin": "default",
     "specs": {
       "power_hp": 450,
       "weight_kg": 1050,
-      "top_speed_kph": 291,
+      "top_speed_kph": 298,
       "drivetrain": "RWD",
       "engine": "3.0L V6",
-      "downforce": 61,
-      "handling": 68,
-      "braking": 76,
+      "downforce": 79,
+      "handling": 90,
+      "braking": 90,
       "power_to_weight": 428.6,
       "accel_0_100s": 3.7
     },
@@ -1251,15 +1258,15 @@
     "mod_search_hint": "Honda NSX GT AC mod RaceDepartment",
     "bundled": false,
     "bop": {
-      "ballast_kg": 120,
-      "restrictor_pct": 12,
+      "ballast_kg": 0,
+      "restrictor_pct": 0,
       "real_ptw": 428.6,
-      "balanced_ptw": 338.5
+      "balanced_ptw": 428.6
     }
   },
   {
     "id": "lotus_elise_gt1",
-    "display_name": "Lotus Elise GT1",
+    "display_name": "Lotus Elise Sport",
     "manufacturer": "Lotus",
     "year": 1997,
     "active_years": [
@@ -1281,8 +1288,8 @@
       "power_to_weight": 271.4,
       "accel_0_100s": 4.9
     },
-    "description": "Don't let the name fool you \u2014 this featherweight one-make racer is built for cornering speed, not straight-line drama. Pound for pound, one of the sharpest handling cars on any GTU grid.",
-    "mod_search_hint": "Lotus Elise GT1 AC mod RaceDepartment",
+    "description": "A featherweight one-make racer built for cornering speed, not straight-line drama. Pound for pound, one of the sharpest handling cars on any GTU grid.",
+    "mod_search_hint": "Lotus Elise race AC mod RaceDepartment",
     "bundled": false,
     "bop": {
       "ballast_kg": 0,
@@ -1456,9 +1463,9 @@
     "bundled": false,
     "bop": {
       "ballast_kg": 120,
-      "restrictor_pct": 2,
+      "restrictor_pct": 5,
       "real_ptw": 343.1,
-      "balanced_ptw": 300.9
+      "balanced_ptw": 291.7
     }
   },
   {
@@ -1489,10 +1496,10 @@
     "mod_search_hint": "Porsche 911 Carrera RSR 993 AC mod RaceDepartment",
     "bundled": false,
     "bop": {
-      "ballast_kg": 87,
+      "ballast_kg": 117,
       "restrictor_pct": 0,
       "real_ptw": 324.1,
-      "balanced_ptw": 299.9
+      "balanced_ptw": 292.4
     }
   },
   {
@@ -1555,6 +1562,7 @@
     },
     "description": "America's answer to the European hypercar set, the Vector M12 borrowed its V12 from Lamborghini and wrapped it in a wedge-shaped body built for the GT1 grid.",
     "mod_search_hint": "Vector M12 GT1 AC mod RaceDepartment",
+    "starter": true,
     "bundled": false,
     "bop": {
       "ballast_kg": 0,
@@ -1616,8 +1624,8 @@
       "drivetrain": "RWD",
       "engine": "6.2L Chevrolet V8",
       "downforce": 76,
-      "handling": 73,
-      "braking": 76,
+      "handling": 72,
+      "braking": 75,
       "power_to_weight": 404.3,
       "accel_0_100s": 3.9
     },

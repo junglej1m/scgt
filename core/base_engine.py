@@ -13,6 +13,8 @@ class CarEntry:
     ballast: int = 0
     restrictor: int = 0
     is_player: bool = False
+    car_id: str = ""        # SCGT car id (data/cars.json), for results/scoring
+    car_class: str = ""     # P1/GT1/GT2/GTS/GTU, for multi-class scoring
 
 
 @dataclass

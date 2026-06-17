@@ -1,6 +1,3 @@
-import json
-import os
-import random
 import pygame
 from typing import List, Optional
 
@@ -8,14 +5,7 @@ from screens.base_screen import BaseScreen
 from ui import theme
 from ui import font_manager as fm
 from ui.widgets import Button, Slider
-from core.base_engine import CarEntry, RaceConfig, SessionDef
-
-
-def _load_ai_drivers() -> List[dict]:
-    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    path = os.path.join(here, "data", "ai_drivers.json")
-    with open(path, encoding="utf-8") as f:
-        return json.load(f)
+from core.base_engine import RaceConfig, SessionDef
 
 
 WEATHER_LABELS = ["Dry", "Damp", "Wet"]
@@ -111,46 +101,22 @@ class RaceConfigScreen(BaseScreen):
         self.push(PreRaceScreen(config=config, car=self._car, track=self._track))
 
     def _build_config(self) -> RaceConfig:
-        from core import roster, settings
+        from core import settings, grid, content
         player_name = settings.get("player_name", "Player")
-        player_bop = self._car.get("bop", {})
+        season_year = settings.get("season_year", settings.SEASON_MAX_YEAR)
 
-        player_car = CarEntry(
-            model=self._car["ac_model"],
-            skin=self._car.get("ac_skin", "default"),
-            driver_name=player_name,
-            is_player=True,
-            ballast=player_bop.get("ballast_kg", 0),
-            restrictor=player_bop.get("restrictor_pct", 0),
+        # A quick race is single-class; the shared builder applies
+        # season-relative BoP and a mixed-model AI field, restricted to cars
+        # the player actually owns so the race is launchable.
+        player_car, ai_cars = grid.build_field(
+            player_car=self._car,
+            season_year=season_year,
+            classes=[self._car["class"]],
+            grid_size=self._ai_count + 1,
+            player_name=player_name,
+            ai_level=self._ai_level,
+            available_models=content.installed_models(),
         )
-
-        car_class = self._car["class"]
-        season_year = settings.get("season_year")
-        class_cars = [c for c in roster.cars_for_year(roster.load_cars(), season_year)
-                      if c["class"] == car_class]
-        if not class_cars:
-            class_cars = [self._car]
-
-        ai_drivers = _load_ai_drivers()
-        class_drivers = [d for d in ai_drivers if d.get("class") == car_class]
-        if len(class_drivers) < self._ai_count:
-            class_drivers = ai_drivers
-        random.shuffle(class_drivers)
-
-        ai_cars = []
-        for i in range(min(self._ai_count, len(class_drivers))):
-            d = class_drivers[i]
-            car = random.choice(class_cars)
-            car_bop = car.get("bop", {})
-            ai_cars.append(CarEntry(
-                model=car["ac_model"],
-                skin="default",
-                driver_name=d["name"],
-                ai_level=max(50, min(100, self._ai_level + random.randint(-5, 5))),
-                team=d.get("team", ""),
-                ballast=car_bop.get("ballast_kg", 0),
-                restrictor=car_bop.get("restrictor_pct", 0),
-            ))
 
         sessions: List[SessionDef] = []
         if self._include_qualify:

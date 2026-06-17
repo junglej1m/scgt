@@ -36,6 +36,7 @@ class ACEngine(BaseEngine):
         )
         self._last_pid: Optional[int] = None
         self._monitor: Optional[ProcessMonitor] = None
+        self._last_config: Optional[RaceConfig] = None
 
     def detect(self) -> bool:
         return self._install_path is not None and os.path.isfile(
@@ -51,6 +52,7 @@ class ACEngine(BaseEngine):
         validate(config, self.get_install_path())
 
     def configure_race(self, config: RaceConfig) -> None:
+        self._last_config = config
         write_race_ini(config, self._docs_path)
         enable_scgt_plugin(self._docs_path)
 
@@ -91,9 +93,10 @@ class ACEngine(BaseEngine):
 
     def read_results(self) -> Optional[RaceResult]:
         player_name = settings.get("player_name", "Player")
+        track_id = self._last_config.track_id if self._last_config else "unknown"
         return read_race_out(
             self._docs_path,
-            track_id="unknown",
+            track_id=track_id,
             player_name=player_name,
             timeout_secs=5.0,
         )

@@ -17,11 +17,13 @@ class PreRaceScreen(BaseScreen):
     STATE_LAUNCHING = "launching"
     STATE_ERROR     = "error"
 
-    def __init__(self, config: RaceConfig, car: dict, track: dict):
+    def __init__(self, config: RaceConfig, car: dict, track: dict,
+                 championship: dict = None):
         super().__init__()
         self._config = config
         self._car = car
         self._track = track
+        self._championship = championship
         self._state = self.STATE_CONFIRM
         self._error_lines: list = []
         self._missing_content: list = []
@@ -93,6 +95,7 @@ class PreRaceScreen(BaseScreen):
             config=self._config,
             car=self._car,
             track=self._track,
+            championship=self._championship,
         ))
 
     def _on_ac_exited(self, pid: int) -> None:

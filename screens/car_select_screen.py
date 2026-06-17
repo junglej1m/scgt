@@ -63,18 +63,21 @@ class CarSelectScreen(BaseScreen):
             label="◀  BACK",
             on_click=self.pop,
         )
-        self._btn_year_prev = Button(
-            rect=pygame.Rect(900, 16, 36, 32),
-            label="◀",
-            font_size=18,
-            on_click=self._prev_year,
-        )
-        self._btn_year_next = Button(
-            rect=pygame.Rect(1184, 16, 36, 32),
-            label="▶",
-            font_size=18,
-            on_click=self._next_year,
-        )
+        # In championship mode the season year is fixed by the championship,
+        # so the year stepper is hidden.
+        if self._mode != "championship":
+            self._btn_year_prev = Button(
+                rect=pygame.Rect(900, 16, 36, 32),
+                label="◀",
+                font_size=18,
+                on_click=self._prev_year,
+            )
+            self._btn_year_next = Button(
+                rect=pygame.Rect(1184, 16, 36, 32),
+                label="▶",
+                font_size=18,
+                on_click=self._next_year,
+            )
 
     def _apply_filter(self) -> None:
         cls = CLASSES[self._selected_class]
@@ -103,6 +106,23 @@ class CarSelectScreen(BaseScreen):
         if not self._filtered:
             return
         car = self._filtered[self._selected_car]
+
+        # Championship: create the season and drop into the hub. The hub owns
+        # the calendar (track/laps/classes), so there is no free track pick.
+        if self._mode == "championship" and self._champ_data:
+            from core.championship import ChampionshipManager
+            from screens.championship_hub_screen import ChampionshipHubScreen
+            mgr = ChampionshipManager()
+            mgr.start_new(
+                self._champ_data["championship_id"],
+                car["id"],
+                settings.get("player_name", "Player"),
+                season_year=self._season_year,
+                slot=0,
+            )
+            self.push(ChampionshipHubScreen(mgr, slot=0))
+            return
+
         from screens.track_select_screen import TrackSelectScreen
         self.push(TrackSelectScreen(
             selected_car=car,
@@ -197,6 +217,10 @@ class CarSelectScreen(BaseScreen):
                 14, theme.GRAY
             )
             surface.blit(mfr_surf, (ir.x + 16, ir.y + 32))
+
+            if car.get("starter"):
+                star = fm.render("★", 16, theme.GOLD)
+                surface.blit(star, (ir.right - 26, ir.y + 8))
 
     def _draw_car_details(self, surface: pygame.Surface) -> None:
         if not self._filtered:

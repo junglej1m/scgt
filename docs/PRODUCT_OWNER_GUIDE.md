@@ -44,6 +44,18 @@ implements it today; `engines/nfs/` is an empty stub. **If "multi-engine"
 support is ever a real roadmap item, that's the seam — right now it's
 unused abstraction, not a delivered feature.**
 
+Three domain modules sit between the data and the screens and are worth
+knowing about:
+- `core/grid.py` — the single grid builder used by both quick races and
+  championship rounds. Filters the roster to the season year, computes
+  **season-relative** BoP for the field, assembles a **multi-class** grid
+  across a round's declared classes, assigns AI drivers per class, and can
+  restrict the field to cars the player actually owns (`available_models`).
+- `core/bop.py` — the BoP math (shared with `tools/bop_model.py`).
+  `compute_field()` balances exactly the cars in a given field.
+- `core/content.py` — the curated *starter set*, mod-acquisition search
+  links, and "what does this championship require?" queries.
+
 ### The AC integration, concretely
 - `engines/ac/ac_detector.py` — locates the AC install (Steam path probing).
 - `engines/ac/race_ini_writer.py` — writes AC's `race.ini` from a `RaceConfig`.
@@ -67,7 +79,14 @@ Three offline tools maintain `data/cars.json`, all run as
 `python tools/<name>.py` from the repo root:
 
 - **`perf_model.py`** — generates the *display* performance stats (acceleration, top speed, handling bars shown in car select) from each car's real specs. Cosmetic/UX only — does not affect actual race physics (AC's own physics files do that).
-- **`bop_model.py`** *(added this session)* — the real-world Balance of Power model. Rates every car's honest power-to-weight from `specs`, finds each class's median pace, and assigns ballast (kg, capped 120) and/or a power restrictor (%, capped 12%) to any car exceeding that median by more than 5%. Writes a `bop` block into `cars.json` via `--apply`. Cars are never buffed — only dominant outliers are reined in, mirroring real GT3/GTE BoP commission practice. This now feeds directly into race setup: AI grids are mixed-model within a class, and each car's ballast/restrictor lands in `race.ini`.
+- **`bop_model.py`** — the offline Balance of Power audit/CLI. The math now
+  lives in `core/bop.py`; this tool reports the all-roster view and `--apply`
+  writes a frozen `bop` block into `cars.json` as a cache/record. **At
+  runtime BoP is computed season-relative** (`core/grid.py` calls
+  `core.bop.compute_field` on the actual season-year field), so the balance
+  reflects who is racing that year, not the all-time roster. Cars are never
+  buffed — only dominant outliers are reined in. Ballast/restrictor flow into
+  `race.ini` per car.
 - **`content_tool.py`** / **`fetch_assets.py`** / **`install_bundled_content.py`** / **`generate_sounds.py`** — content-acquisition/packaging helpers, mainly relevant to producing a `BUNDLE_MODS=True` licensed build.
 
 **Operationally**: any time car specs in `cars.json` are hand-edited, both
@@ -77,13 +96,22 @@ Neither runs automatically — there's no CI hook enforcing this yet.
 
 ## 4. Current state / what's actually done vs. assumed
 
-- ✅ Full screen flow: intro → main menu → car/track select → race config → pre-race content check → AC launch → race monitor → results → championship.
-- ✅ Season-year filtering, BoP, mixed-car-class grids, championship points/standings, save persistence (`core/save_manager.py`).
+- ✅ Full quick-race flow: main menu → car/track select → race config → pre-race content check → AC launch → race monitor → results.
+- ✅ **Championship campaign is now fully wired** (previously the data layer existed but nothing in the screen flow used it). Flow: championship select → pick car (season year locked to the championship's era) → **Championship Hub** (`screens/championship_hub_screen.py`) showing the calendar + live per-class standings → race the next round (multi-class field from the round's declared classes) → results recorded **per class** → hub advances the season → repeat to a final standings. Seasons save/resume per championship (slot 0); selecting a championship with an existing save resumes it.
+- ✅ **Per-class scoring**: in a multi-class race the class winner gets full points even if mid-pack overall (`core/championship.py`); standings are partitioned by class and each championship uses its own `points_table`.
+- ✅ Season-relative BoP, multi-class grids, season-year filtering, save persistence (`core/save_manager.py`).
+- ✅ **Starter Cup** (`starter_cup` in `championship.json`): a short, recommended first season on base-AC tracks using a curated starter set, plus an `available_models` filter so a race fields only cars the player owns — the lowest-friction path to a first race.
 - ✅ First-run setup wizard with AC auto-detect, plugin install, content-completeness check, and a guided install flow for missing mods.
-- ✅ 69 passing pytest tests covering BoP math, championship points, race.ini writing, AC metadata parsing, result reading, and the new mixed-grid wiring — but **no UI/visual test coverage**; screen correctness is verified by manual play, not automated.
+- ✅ 89 passing pytest tests, including BoP math, **season-relative grid building** (`test_grid.py`), **end-to-end championship scoring** (`test_championship_flow.py`), content/starter helpers (`test_content.py`), and **headless screen smoke tests** (`test_screens_smoke.py`) that construct/render the screens and drive a championship round. Visual polish is still verified by manual play.
 - ⚠️ `engines/nfs/` is a non-functional stub — don't represent multi-engine support as shipped.
-- ⚠️ Two AC-path manual-entry bugs were just fixed (textbox/button hit-rects had drifted out of sync with where they're drawn, in both the setup wizard and Options screen) — worth a regression pass on any other hand-rolled (non-`Button`-class) clickable UI, since this is an easy class of bug to reintroduce. `ui/widgets.py`'s `Button` stores its rect once and reuses it for both draw and hit-test; anywhere that pattern isn't used is a future bug risk.
-- ⚠️ `data/ai_drivers.json` had zero P1-class driver names until this session (added 10); worth spot-checking other classes for similarly thin AI driver pools.
+- ⚠️ AC result parsing (`result_reader.py` + the `scgt_bridge` plugin) is still verified by reasoning, not against a live AC install. The plugin's per-car `total_time_ms` is wall-clock-since-start, so AI classification order should be re-verified on real hardware.
+
+### Roster/class changes this session (re-run the tools after any further spec edits)
+- Ferrari F40 LM power corrected 700 → 600 hp (was the worst BoP outlier).
+- Honda NSX moved GTU → GT2 (where it historically raced; removed the GTU class's incoherent top end).
+- Lotus Elise "GT1" renamed "Lotus Elise Sport" (it models the road-based car, not the real 600 hp Elise GT1).
+- `data/ai_drivers.json` expanded/cleaned to ~12–14 real period drivers per class (fixed "Gordon Murray" the designer and the truncated "Hans-Joachim").
+- Class counts: P1 12, GT1 12, GT2 9, GTS 7, GTU 8 (48 total).
 
 ## 5. Where to look for what
 
@@ -91,11 +119,13 @@ Neither runs automatically — there's no CI hook enforcing this yet.
 |---|---|
 | "What cars/tracks exist and when were they active?" | `data/cars.json`, `data/tracks.json` |
 | "How is the season-year filter applied?" | `core/roster.py` |
-| "How does a race actually get configured and launched?" | `screens/race_config_screen.py` → `core/base_engine.py` → `engines/ac/*` |
-| "How are results parsed and standings updated?" | `engines/ac/result_reader.py`, `core/championship.py` |
-| "How is BoP computed?" | `tools/bop_model.py` (run with no flags for a human-readable report) |
+| "How does a race actually get configured and launched?" | `screens/race_config_screen.py` → `core/grid.py` → `core/base_engine.py` → `engines/ac/*` |
+| "How is the grid (player + AI, multi-class, BoP) built?" | `core/grid.py` |
+| "How does a championship season run?" | `screens/championship_hub_screen.py` → `core/championship.py` |
+| "How are results parsed and standings updated (per class)?" | `engines/ac/result_reader.py`, `core/championship.py` |
+| "How is BoP computed?" | `core/bop.py` (runtime, season-relative); `tools/bop_model.py` (offline report/cache) |
+| "What's the starter set / how do I reduce first-race friction?" | `core/content.py`, `starter_cup` in `data/championship.json` |
 | "Where do user settings/save data live on disk?" | `core/settings.py`, `core/save_manager.py` |
-| "What's a known content gap for a given season?" | `python tools/bop_model.py` / `screens/content_guide_screen.py` logic |
 
 ## 6. Running things
 

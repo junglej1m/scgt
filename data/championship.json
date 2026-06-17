@@ -1,6 +1,28 @@
 {
   "championships": [
     {
+      "id": "starter_cup",
+      "display_name": "GT Starter Cup",
+      "short_name": "Starter Cup",
+      "recommended": true,
+      "starter": true,
+      "description": "The recommended first season. Four short GT1 rounds on circuits that ship with Assetto Corsa, using a curated starter set of cars — the fastest way onto the grid without hunting down the whole roster.",
+      "seasons": [
+        {
+          "year": 1997,
+          "rounds": [
+            {"track_id": "silverstone",   "laps": 6, "classes": ["GT1"], "name": "Silverstone Starter Sprint"},
+            {"track_id": "monza",         "laps": 6, "classes": ["GT1"], "name": "Monza Starter Sprint"},
+            {"track_id": "spa",           "laps": 5, "classes": ["GT1"], "name": "Spa Starter Sprint"},
+            {"track_id": "nurburgring_gp","laps": 7, "classes": ["GT1"], "name": "Nürburgring Starter Final"}
+          ]
+        }
+      ],
+      "points_table": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+      "grid_size": 8,
+      "ai_level": 85
+    },
+    {
       "id": "imsa_gt_world",
       "display_name": "IMSA GT World Championship",
       "short_name": "GT World",

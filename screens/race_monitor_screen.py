@@ -11,13 +11,15 @@ from core import event_bus
 class RaceMonitorScreen(BaseScreen):
     """Shown while AC is running. Minimizes to tray and monitors for exit."""
 
-    def __init__(self, pid: int, engine, config, car: dict, track: dict):
+    def __init__(self, pid: int, engine, config, car: dict, track: dict,
+                 championship: dict = None):
         super().__init__()
         self._pid = pid
         self._engine = engine
         self._config = config
         self._car = car
         self._track = track
+        self._championship = championship
         self._anim_t = 0.0
         self._status = "Race in progress"
         self._telemetry: Optional[dict] = None
@@ -55,6 +57,7 @@ class RaceMonitorScreen(BaseScreen):
             car=self._car,
             track=self._track,
             config=self._config,
+            championship=self._championship,
         ))
 
     def _on_race_started(self, telemetry: dict) -> None:

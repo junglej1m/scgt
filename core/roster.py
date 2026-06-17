@@ -24,3 +24,15 @@ def cars_for_year(cars: List[dict], year: int) -> List[dict]:
         if start <= year <= end:
             result.append(car)
     return result
+
+
+def class_by_ac_model(cars: List[dict] = None) -> dict:
+    """Map each car's AC model string to its SCGT class (for results/scoring)."""
+    if cars is None:
+        cars = load_cars()
+    return {c["ac_model"]: c["class"] for c in cars}
+
+
+def class_for_model(ac_model: str, cars: List[dict] = None) -> str:
+    """Return the SCGT class for a given AC model string, or '' if unknown."""
+    return class_by_ac_model(cars).get(ac_model, "")

@@ -119,6 +119,7 @@
     "laps_default": 7,
     "description": "The greatest racing circuit in the world. Raidillon, Pouhon, the Bus Stop — Spa is a temple of motorsport where weather can change mid-lap. Fast, challenging, unforgiving and utterly beautiful.",
     "image": "spa_map.png",
+    "starter": true,
     "note": "Included with base Assetto Corsa install",
     "bundled": false
   },
@@ -135,6 +136,7 @@
     "laps_default": 8,
     "description": "The home of British motorsport. Silverstone's high-speed sequences — Maggotts-Becketts-Chapel, Copse, Stowe — demand complete trust in your car's aerodynamics. A true test of GT machinery at the limit.",
     "image": "silverstone_map.png",
+    "starter": true,
     "note": "Included with base Assetto Corsa install",
     "bundled": false
   },
@@ -151,6 +153,7 @@
     "laps_default": 8,
     "description": "The Temple of Speed. Monza is pure flat-out intensity — long straights, heavy braking zones and minimal downforce required. The sound of prototype engines accelerating out of Lesmo resonates through the royal park.",
     "image": "monza_map.png",
+    "starter": true,
     "note": "Included with base Assetto Corsa install",
     "bundled": false
   },
@@ -167,6 +170,7 @@
     "laps_default": 9,
     "description": "The cathedral of motorsport, the GP circuit combines the technical demands of a modern facility with the emotional weight of the Green Hell next door. Fast, flowing and deeply satisfying.",
     "image": "nurburgring_gp_map.png",
+    "starter": true,
     "note": "Included with base Assetto Corsa install",
     "bundled": false
   },
